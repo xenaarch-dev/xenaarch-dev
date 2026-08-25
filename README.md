@@ -11,3 +11,9 @@ Three projects, all related, each a dependency of the next:
 ---
 
 Linux / Python / C++ · WSL2 · Landlock · seccomp-bpf
+
+## Writeups
+
+- [How I built a kernel-enforced sandbox for LLM agent tool calls](https://dev.to/xenaarchdev/how-i-built-a-kernel-enforced-sandbox-for-llm-agent-tool-calls-fm6)
+- [Building a framework-agnostic eval harness for LLM agents](https://dev.to/xenaarchdev/building-a-framework-agnostic-eval-harness-for-llm-agents-f5j)
+- [xenarchos: a confirmed, sandboxed, auditable skill runner](https://dev.to/xenaarchdev/xenarchos-a-confirmed-sandboxed-auditable-skill-runner-built-on-two-open-source-dependencies-efp)
